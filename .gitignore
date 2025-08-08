@@ -1,0 +1,5 @@
+outputs/** 
+*.out
+*.bin
+*.txt
+*.traceg
