@@ -5,11 +5,11 @@ CXX = g++
 CXXFLAGS = -std=c++17 -Wall -Wextra -g # -g for debugging info, -Wall -Wextra for warnings
 
 # Directories
-GCOM_REPOS_ROOT = ~/analytical_model_repos/gcom
-GZSTREAM_DIR = $(GCOM_REPOS_ROOT)/third-party/gzstream
+# GCOM_REPOS_ROOT = ~/analytical_model_repos/gcom
+GZSTREAM_DIR = /staff/caoshiheng/analytical_model_repos/gcom/third-party/gzstream
 
-GCSTACK_REPOS_ROOT = ~/analytical_model_repos/gcstack_gcscaler/gcscaler
-BOOST_ROOT = $(GCSTACK_REPOS_ROOT)/third-party/boost_1_86_0
+# GCSTACK_REPOS_ROOT = /staff/caoshiheng/analytical_model_repos/gcstack_gcscaler/gcscaler
+BOOST_ROOT = /staff/caoshiheng/local/boost_1_86_0
 BOOST_LIB_DIR = $(BOOST_ROOT)/stage/lib
 
 # Include Paths (-I)

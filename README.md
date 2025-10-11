@@ -25,7 +25,7 @@ make clean && make
 
 python cluster_and_select_warp.py outputs benchmark.txt
 
-./txt_to_boost_bin benchmark.txt rptv_warp_selector.bin
+./txt_to_boost_bin.out benchmark.txt rptv_warp_selector.bin
 ```
 The warp index is across threadblock. For example:
 ```bash
