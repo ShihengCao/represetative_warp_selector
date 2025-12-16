@@ -52,7 +52,7 @@ then run
 python parse_result.py result.txt deepbench_gemm_gcom.csv
 ```
 
-Not official support for [GCoM \[ISCA '22\]](https://doi.org/10.1145/3470496.3527384), [GCStack+GCScaler \[ISCA '25\]](https://doi.org/10.1145/3695053.3731068), [Accel-sim \[ISCA '20\]](hhttps://doi.org/10.1109/ISCA45697.2020.00047)  
+Not official support for [GCoM \[ISCA '22\]](https://doi.org/10.1145/3470496.3527384), [GCStack+GCScaler \[ISCA '25\]](https://doi.org/10.1145/3695053.3731068), [Accel-sim \[ISCA '20\]](https://doi.org/10.1109/ISCA45697.2020.00047)  
 See more details in:  
 https://github.com/yonsei-hpcp/gcom   
 https://github.com/yonsei-hpcp/gcstack_gcscaler  
